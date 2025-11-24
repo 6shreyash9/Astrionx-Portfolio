@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agency - Luxury Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script type="text/javascript">
+        (function(){
+            emailjs.init({
+                publicKey: "aVbdNVo9IrPhOgpjk", // Replace with your EmailJS public key
+            });
+        })();
+    </script>
+</head>
+<body>
+    <canvas id="webgl"></canvas>
+    
+    <nav class="navbar">
+        <a href="#home" class="nav-logo">ASTRIONX</a>
+        <div class="nav-menu">
+            <a href="#home" class="nav-link">home</a>
+            <a href="#about" class="nav-link">about</a>
+            <a href="#work" class="nav-link">work</a>
+            <a href="#contact" class="nav-link">contact</a>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="line">Creative</span>
+                    <span class="line">Development</span>
+                    <span class="line">Agency</span>
+                </h1>
+                <p class="hero-subtitle">We build exceptional digital experiences</p>
+            </div>
+            <div class="scroll-indicator">
+                <span>Scroll</span>
+                <div class="scroll-line"></div>
+            </div>
+        </section>
+
+        <section class="partners" id="about">
+            <h2 class="section-title">Meet The Team</h2>
+            <div class="partners-grid">
+                
+                <div class="partner-card">
+                    <div class="partner-img-wrapper">
+                        <div class="partner-img">A</div>
+                    </div>
+                    <h3 class="partner-name">Aakash Dilliwar</h3>
+                    <p class="partner-role">Creative Director</p>
+                    <p class="partner-bio">10+ years crafting digital experiences with a focus on UI/UX and brand strategy</p>
+                    <div class="partner-skills">
+                        <span>UI/UX</span>
+                        <span>Strategy</span>
+                        <span>Design</span>
+                    </div>
+                    <div class="partner-socials">
+                        <a href="#" class="social-link">in</a>
+                        <a href="#" class="social-link">𝕏</a>
+                    </div>
+                </div>
+
+                <div class="partner-card">
+                    <div class="partner-img-wrapper">
+                        <div class="partner-img">S</div>
+                    </div>
+                    <h3 class="partner-name">Shreyash Nashine</h3>
+                    <p class="partner-role">Lead Developer</p>
+                    <p class="partner-bio">Full-stack architect specializing in React, Three.js, and scalable web applications</p>
+                    <div class="partner-skills">
+                        <span>React</span>
+                        <span>Three.js</span>
+                        <span>WebGL</span>
+                    </div>
+                    <div class="partner-socials">
+                        <a href="#" class="social-link">in</a>
+                        <a href="#" class="social-link">GH</a>
+                    </div>
+                </div>
+
+                <div class="partner-card">
+                    <div class="partner-img-wrapper">
+                        <div class="partner-img">M</div>
+                    </div>
+                    <h3 class="partner-name">Aditya Raj Singh</h3>
+                    <p class="partner-role">Partner & Ceo</p>
+                    <p class="partner-bio">Digital strategist bridging technology and business with data-driven solutions</p>
+                    <div class="partner-skills">
+                        <span>Strategy</span>
+                        <span>Analytics</span>
+                        <span>Growth</span>
+                    </div>
+                    <div class="partner-socials">
+                        <a href="#" class="social-link">in</a>
+                        <a href="#" class="social-link">𝕏</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="projects" id="work">
+            <h2 class="section-title">Selected Work</h2>
+            <div class="projects-list">
+                
+                <div class="project-item">
+                    <div class="project-video-wrapper">
+                        <video class="project-video" autoplay loop muted playsinline>
+                            <source src="holiday homes.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-number">01</span>
+                        <h3 class="project-title">Resort Website</h3>
+                        <p class="project-desc">Modern Restaurant Website</p>
+                        <div class="project-tags">
+                            <span>Html</span>
+                            <span>Css</span>
+                            <span>Js</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-item">
+                    <div class="project-video-wrapper">
+                        <video class="project-video" autoplay loop muted playsinline>
+                            <source src="sspu.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-number">02</span>
+                        <h3 class="project-title">Personalised Career Roadmap</h3>
+                        <p class="project-desc">Personal Ai career Coach</p>
+                        <div class="project-tags">
+                            <span>Html Css</span>
+                            <span>Js</span>
+                            <span>Python + Ai</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-item">
+                    <div class="project-video-wrapper">
+                        <video class="project-video" autoplay loop muted playsinline>
+                            <source src="berries.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-number">03</span>
+                        <h3 class="project-title">Premium Cafe Website</h3>
+                        <p class="project-desc">Pink-Themed Cafe Website</p>
+                        <div class="project-tags">
+                            <span>Html Css</span>
+                            <span>React</span>
+                            <span>Js</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-item">
+                    <div class="project-video-wrapper">
+                        <video class="project-video" autoplay loop muted playsinline>
+                            <source src="gurchanaa.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-number">04</span>
+                        <h3 class="project-title">Food-Brand Website</h3>
+                        <p class="project-desc">Modern interactive Snack Brand Website with stunning animations</p>
+                        <div class="project-tags">
+                            <span>GSAP</span>
+                            <span>Html Css</span>
+                            <span>Js</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="contact" id="contact">
+            <div class="contact-content">
+                <h2 class="section-title">Let's Work Together</h2>
+                <p class="contact-subtitle">Have a project in mind? Let's create something amazing.</p>
+                <form class="contact-form" id="contact-form">
+                    <div class="form-row">
+                        <input type="text" name="user_name" placeholder="Name" required>
+                        <input type="email" name="user_email" placeholder="Email" required>
+                    </div>
+                    <textarea name="message" placeholder="Message" required></textarea>
+                    <button type="submit" class="submit-btn">
+                        <span>Send Message →</span>
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-left">
+                <span class="footer-logo">ASTRIONX</span>
+                <p>© 2025 All Rights Reserved</p>
+            </div>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#work">Work</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="animations.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
